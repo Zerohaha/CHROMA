@@ -10,7 +10,7 @@ Coaxial OR-PAM / WFM optical ray-tracing layout, Zemax OpticStudio models, vendo
 | `zemax_models/Fluo.zos` | Zemax OpticStudio wide-field fluorescence collection optical model |
 | `zemax_models/PA_30mm.zos` | Zemax OpticStudio photoacoustic excitation optical model (standard `f = 30 mm` Edmund Optics `87916` objective) |
 | `zemax_models/PA_25mm.zos` | Zemax OpticStudio photoacoustic excitation optical model (`f = 25 mm` Edmund Optics `87915` objective variant) |
-| `zemax_models/Lib/` | Commercial lens prescriptions (`edmund_63702.zmx`, `edmund_87915.zmx`, `edmund_87916.zmx`, `lightpath354550.zmx`), `ZT532dcrb.DAT`, and Chroma filter transmission table (`Chroma-SpectraViewer-Export-Transmission.xlsx`) |
+| `zemax_models/Lib/` | Commercial lens prescriptions (`edmund_63702.zmx`, `edmund_87916.zmx`, `lightpath354550.zmx`), `ZT532dcrb.DAT`, and Chroma filter transmission table (`Chroma-SpectraViewer-Export-Transmission.xlsx`) |
 | `spectral_characterization/` | Publication-grade SVG spectral curves for `GCaMP6f/` (Fig. S1g), `LXML-PM01-0100/` green reflectance LED (Fig. S1h), and modular `jRCaMP1b/` dual-wavelength filter set |
 
 ![CHROMA Coaxial Zemax Optical Layout](Zemax_Optical_Layout.png)
