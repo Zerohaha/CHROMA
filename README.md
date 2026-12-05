@@ -17,8 +17,6 @@
 | :--- | :--- |
 | **Modalities** | Simultaneous OR-PAM (532 nm; modular 532/560 nm sO₂) + multicolor WFM (470 nm GCaMP6f excitation + ~525 nm reflectance) |
 | **Field of view (FOV)** | 6 × 6 mm² (~36 mm²) full dorsal cortex; 2.3 × 3.2 mm² local ROI |
-| **Lateral resolution** | 10.05 ± 1.07 μm (OR-PAM) and 10.68 ± 3.42 μm (WFM) across FOV (114 lp mm⁻¹, 8.8 μm on USAF-1951) |
-| **Simultaneous frame rate** | 1–2.5 Hz (512 × 512 OR-PAM), 10 Hz (256 × 256 OR-PAM), up to 24 Hz (local ROI, 256 × 100) |
 | **Headpiece weight** | ~5.8 g (counterweight-assisted pulley tether offsets ~4 g) |
 | **Per-probe BOM cost** | ~US\$1,584.41 per headpiece (<3% of ~US\$56,701.36 complete reusable setup; see [`Hardware/CHROMA_BOM.xlsx`](Hardware/CHROMA_BOM.xlsx)) |
 
