@@ -1,0 +1,71 @@
+##############################################################
+#
+# Xilinx Core Generator version 14.7
+# Date: Sat Feb 22 15:48:24 2020
+#
+##############################################################
+#
+#  This file contains the customisation parameters for a
+#  Xilinx CORE Generator IP GUI. It is strongly recommended
+#  that you do not manually alter this file as it may cause
+#  unexpected and unsupported behavior.
+#
+##############################################################
+#
+#  Generated from component: xilinx.com:ip:v_rgb2ycrcb:6.01.a
+#
+##############################################################
+#
+# BEGIN Project Options
+SET addpads = false
+SET asysymbol = true
+SET busformat = BusFormatAngleBracketNotRipped
+SET createndf = false
+SET designentry = Verilog
+SET device = xc6slx9
+SET devicefamily = spartan6
+SET flowvendor = Other
+SET formalverification = false
+SET foundationsym = false
+SET implementationfiletype = Ngc
+SET package = csg225
+SET removerpms = false
+SET simulationfiles = Behavioral
+SET speedgrade = -2
+SET verilogsim = true
+SET vhdlsim = false
+# END Project Options
+# BEGIN Select
+SELECT RGB_to_YCrCb_Color-Space_Converter xilinx.com:ip:v_rgb2ycrcb:6.01.a
+# END Select
+# BEGIN Parameters
+CSET acoef=0.299
+CSET active_cols=1920
+CSET active_rows=1080
+CSET bcoef=0.114
+CSET cbmax=4095
+CSET cbmin=0
+CSET cboffset=2048
+CSET ccoef=0.877283
+CSET component_name=rgb2ycbcr
+CSET crmax=4095
+CSET crmin=0
+CSET croffset=2048
+CSET dcoef=0.492111
+CSET has_axi4_lite=false
+CSET has_clamp=true
+CSET has_clip=true
+CSET has_debug=false
+CSET has_intc_if=false
+CSET input_range=0_to_255_for_Computer_Graphics
+CSET s_axis_video_data_width=12
+CSET standard_sel=YUV
+CSET ymax=4095
+CSET ymin=0
+CSET yoffset=256
+# END Parameters
+# BEGIN Extra information
+MISC pkg_timestamp=2012-08-29T03:23:07Z
+# END Extra information
+GENERATE
+# CRC: 8112d97a

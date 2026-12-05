@@ -1,0 +1,125 @@
+# ==============================================================================
+# OS & Editor clutter
+# ==============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.swp
+*.swo
+*.bak
+*.BAK
+*.tmp
+.vscode/
+.idea/
+*.iml
+
+# ==============================================================================
+# MATLAB
+# ==============================================================================
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+*.slxc
+
+# ==============================================================================
+# Python / Jupyter / Deep Learning
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+wandb/
+runs/
+tensorboard/
+
+# ==============================================================================
+# SolidWorks / CAD temporary & journal files
+# ==============================================================================
+~$*.SLDPRT
+~$*.SLDASM
+~$*.SLDDRW
+*.swj
+swxJRNL.swj
+swxJRNL.BAK
+
+# ==============================================================================
+# Zemax temporary / session files
+# ==============================================================================
+*.CFG
+*.SES
+*.ZDA
+
+# ==============================================================================
+# PCB / EDA (Altium / KiCad / EasyEDA) temporary & backup files
+# ==============================================================================
+History/
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+*-backups/
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# ==============================================================================
+# Xilinx ISE / Vivado FPGA build artifacts (keep .v/.vh/.ucf/.xdc/.xise/.bit as needed)
+# ==============================================================================
+_xmsgs/
+_ngo/
+xst/
+xlnx_auto_0_xdb/
+iseconfig/
+isim/
+*.cmd_log
+*.xmsgs
+*.xrpt
+*.gise
+*.syr
+*.ngc
+*.ngr
+*.ngd
+*.bld
+*.ncd
+*.pcf
+*.map
+*.mrp
+*.ngm
+*.par
+*.pad
+*.ptwx
+*.unroutes
+*.xpi
+*.twr
+*.twx
+*.drc
+*.bgn
+*.log
+*.jou
+*.str
+Hardware/firmware/**/*.html
+Hardware/firmware/**/*.xml
+
+# ==============================================================================
+# Large binary / raw data safeguards (GitHub 100 MB per-file limit)
+# Keep compact example datasets in Data/example_datasets/; host large raw files on Zenodo
+# ==============================================================================
+*.avi
+*.mkv
+*.raw
+# Uncomment below if placing large local data in Data/raw_data/ without Git LFS:
+# Data/raw_data/*.dat
+# Data/raw_data/*.tif
+# Data/raw_data/*.tiff
+# Data/raw_data/*.mat
+# Data/raw_data/*.h5
+# Data/raw_data/*.mp4

@@ -1,0 +1,52 @@
+# Normalize line endings across Windows / macOS / Linux
+* text=auto
+
+# Keep source code and docs strictly LF
+*.md text eol=lf
+*.py text eol=lf
+*.m text eol=lf
+*.v text eol=lf
+*.vh text eol=lf
+*.ucf text eol=lf
+*.xdc text eol=lf
+*.c text eol=lf
+*.h text eol=lf
+*.cpp text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.cff text eol=lf
+
+# Windows scripts
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files (prevent text diff / line-ending corruption)
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.step binary
+*.STEP binary
+*.stp binary
+*.stl binary
+*.STL binary
+*.zmx binary
+*.zos binary
+*.zar binary
+*.bit binary
+*.mcs binary
+*.mat binary
+*.dat binary
+*.xlsx binary
+*.tif binary
+*.tiff binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.mp4 binary
+*.h5 binary
+*.pth binary
+*.pt binary
+*.onnx binary
+*.zip binary

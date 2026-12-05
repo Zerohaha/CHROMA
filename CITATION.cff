@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: "CHROMA: a miniaturized multimodal microscope for simultaneous cortex-wide neurovascular imaging in freely behaving mice"
+message: "If you use the CHROMA hardware designs, software pipelines, or datasets, please cite our work as below."
+type: software
+authors:
+  - family-names: Li
+    given-names: Linyang
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  - family-names: Liang
+    given-names: Xiao
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  - family-names: Li
+    given-names: Baochen
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  - family-names: Qin
+    given-names: Wei
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  - family-names: Cao
+    given-names: Jingjie
+    affiliation: "School of Instrumentation Science and Engineering, Harbin Institute of Technology, Harbin, China"
+  - family-names: Zhao
+    given-names: Quanbo
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  - family-names: Qu
+    given-names: Liying
+    affiliation: "School of Instrumentation Science and Engineering, Harbin Institute of Technology, Harbin, China"
+  - family-names: Guo
+    given-names: Heng
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  - family-names: Li
+    given-names: Tingting
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  - family-names: Zhao
+    given-names: Weisong
+    affiliation: "School of Instrumentation Science and Engineering, Harbin Institute of Technology, Harbin, China"
+  - family-names: Xi
+    given-names: Lei
+    email: "xilei@sustech.edu.cn"
+    affiliation: "Department of Biomedical Engineering, Southern University of Science and Technology, Shenzhen, China"
+license: MIT
+keywords:
+  - photoacoustic microscopy
+  - wide-field fluorescence microscopy
+  - miniaturized microscope
+  - neurovascular coupling
+  - freely behaving mice
+  - calcium imaging
+  - open-source hardware
+repository-code: "https://github.com/Zerohaha/CHROMA"
