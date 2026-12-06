@@ -13,7 +13,7 @@ Standardized, runnable image preprocessing, cross-modal vascular LWM registratio
 | [`preprocessing/calibration_grid_rectification/`](preprocessing/calibration_grid_rectification/) | MATLAB | 2D MEMS scan-nonlinearity rectification (`run_grid_rectification.m`) + 20 × 20 calibration grid sample (Fig. S5b–d) |
 | [`preprocessing/wfm_otf_denoising/`](preprocessing/wfm_otf_denoising/) | MATLAB | OTF-constrained sCMOS noise correction (`scmos_ncs_denoise.m`) following Liu et al., *Nature Methods* 2017 + 16-bit WFM sample (Fig. S7a,b) |
 | [`preprocessing/sn2n_restoration/`](preprocessing/sn2n_restoration/) | Python | Self-supervised SN2N (`AUnet`) PyTorch inference (`run_sn2n_inference.py`) + pretrained checkpoint + 512 × 512 sample (Fig. S6) |
-| [`image_registration/cross_modal_lwm/`](image_registration/cross_modal_lwm/) | MATLAB | Standardized Local Weighted Mean (`fitgeotrans(..., 'lwm', 12)`) cross-modal vascular registration (`run_cross_modal_lwm.m`) + 42-landmark sample (Fig. S7c,d) |
+| [`image_registration/cross_modal_lwm/`](image_registration/cross_modal_lwm/) | MATLAB | Standardized distance-weighted local-affine LWM (`N = 6`) cross-modal vascular registration (`run_cross_modal_lwm.m`) + 42-landmark sample |
 | [`motion_correction/two_stage_rigid_pipeline/`](motion_correction/two_stage_rigid_pipeline/) | Python | Canonical two-stage coarse-to-fine NCC → ECC rigid MC & Lucas–Kanade / 20× DFT DoG audit (`run_two_stage_mc.py`) + Fig. S9 2-frame WFM & PA sample pairs |
 
 ## Python Environment Setup (for SN2N & Motion Correction)
